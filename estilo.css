@@ -152,6 +152,8 @@ blockquote{margin:0}blockquote p{font-size:clamp(1.5rem,2.3vw,2.1rem);line-heigh
 .ficha:first-child{border:0;padding-top:0}
 .ficha h2{font-size:clamp(2.5rem,4.4vw,4rem)}
 .ficha-oque{margin:16px 0 28px;font-size:1.3125rem;line-height:1.4;max-width:46ch;text-wrap:pretty}
+.ficha-foto{margin:0 0 28px}.ficha-foto img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:var(--raio)}.ficha-foto figcaption{margin-top:8px;font-size:.9375rem;color:var(--texto-suave)}
+.foto-sauna img{object-position:50% 78%}.foto-banho-de-gelo img{object-position:50% 40%}
 .ficha dl>div{border:0;padding:0}.ficha dl{display:grid;grid-template-columns:5fr 5fr 4fr;gap:24px clamp(20px,2.6vw,40px);margin-bottom:26px}
 .ficha dt{font-weight:650}.ficha dd{margin-top:4px;color:var(--texto-suave);font-size:1.0625rem;line-height:1.5}
 .primeira{margin:clamp(64px,8vw,120px) var(--margem) 0;border-radius:var(--raio);overflow:hidden;background:var(--gelo);display:grid;grid-template-columns:5fr 7fr}
@@ -191,7 +193,7 @@ address{font-style:normal}address strong{font-size:1.25rem}
  .etapas,.procura>div,.pessoas-lista>li{grid-template-columns:1fr}.pessoas-lista .botao{justify-self:start}.procura a{gap:14px}.procura a:first-child{border-radius:20px 20px 5px 5px}.procura a:last-child{border-radius:5px 5px 20px 20px}.atletas>img{height:auto;aspect-ratio:4/3}
  .capa{min-height:0}.capa>img{height:auto;aspect-ratio:4/3}.primeira img{height:auto;aspect-ratio:4/3}
  .indice ul{position:static;display:flex;flex-wrap:wrap;gap:0 20px}
- .ficha dl{grid-template-columns:1fr;gap:18px}
+ .ficha dl{grid-template-columns:1fr;gap:18px}.ficha-foto img{aspect-ratio:3/2}
 }
 @media(max-width:640px){
  :root{--raio:22px}
